@@ -1,0 +1,11 @@
+# Root gitignore
+.idea/
+.vscode/
+*.iml
+target/
+node_modules/
+.DS_Store
+
+# Ignore all subdirectories that will be individual repos
+# Only if the user intends to keep the parent as a container only
+# For now, let's just ignore common artifacts
